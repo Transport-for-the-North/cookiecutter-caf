@@ -82,6 +82,8 @@
 > This section of the README hasn't been written yet, but it will contain a brief
 > description of what the tool is intended to do.
 
+<!-- TODO: write the package description and features -->
+
 ### Main Features
 
 > [!IMPORTANT]
@@ -90,6 +92,9 @@
 - **Feature 1** - description
 
 #### Work-in-Progress
+
+> [!IMPORTANT]
+> This section of the README hasn't been written yet.
 
 - **Work in progress feature** - description of feature not yet release.
 
@@ -114,6 +119,8 @@ For more details on CAF Analytical Stages see the [description within TfN's GitH
 > {{ cookiecutter.project_slug }} has not been published yet so cannot be installed from
 > conda-forge or PyPI, see [Installation from GitHub](#installation-from-github).
 
+<!-- TODO: update this section based on publishing
+
 The latest released version are available at the [Python
 Package Index (PyPI)](https://pypi.org/project/{{ cookiecutter.project_slug }}) and on [Conda](https://anaconda.org/conda-forge/{{ cookiecutter.project_slug }}).
 
@@ -124,6 +131,7 @@ conda install -c conda-forge {{ cookiecutter.project_slug }}
 ```sh
 pip install {{ cookiecutter.project_slug }}
 ```
+-->
 
 > [!TIP]
 >
@@ -147,7 +155,13 @@ pip install "git+{{ cookiecutter.github_url }}"
 
 ## Usage
 
-{{ cookiecutter.project_slug }} provides and Command-line (CLI) and graphical interface (GUI) to use many of it's
+> [!IMPORTANT]
+> This section of the README was generated from a template and
+> has not been checked by the author yet.
+
+<!-- TODO: update this section based on package interfaces -->
+
+{{ cookiecutter.project_slug }} provides a Command-line (CLI) and graphical interface (GUI) to use many of it's
 features without the need to write any Python code, see the [Tool Usage section]({{ cookiecutter.__readthedocs_url }}/stable/usage/index.html)
 of the user guide for more details.
 
@@ -156,7 +170,7 @@ of the user guide for more details.
 The tool can be run from command line, with the command:
 
 ```sh
-{{ cookiecutter.project_slug }}
+{{ cookiecutter.package_name }}
 ```
 
 See [Command-Line Interface (User Guide)]({{ cookiecutter.__readthedocs_url }}/stable/usage/cli.html)
